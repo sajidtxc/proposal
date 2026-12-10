@@ -1,0 +1,209 @@
+@import "tailwindcss";
+
+@theme {
+  /* Velvet Keepsake Palette */
+  --color-parchment: #F7EFE2;
+  --color-on-parchment: #3A1818;
+  --color-gingham-red: #B82935;
+  --color-velvet: #5C1119;
+  --color-light-primary: #4E000E;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #6E1620;
+  --color-light-on-primary-container: #FFDAD9;
+  --color-light-secondary: #845051;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFBBBB;
+  --color-light-on-secondary-container: #7B4849;
+  --color-light-tertiary: #00282A;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #003F42;
+  --color-light-on-tertiary-container: #B8ECEF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FFF8F7;
+  --color-light-on-background: #231919;
+  --color-light-surface: #FFF8F7;
+  --color-light-surface-dim: #E9D6D5;
+  --color-light-surface-bright: #FFF8F7;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FFF0EF;
+  --color-light-surface-container: #FDE9E9;
+  --color-light-surface-container-high: #F7E4E3;
+  --color-light-surface-container-highest: #F2DEDD;
+  --color-light-on-surface: #231919;
+  --color-light-surface-variant: #F9DCDB;
+  --color-light-on-surface-variant: #564242;
+  --color-light-outline: #897171;
+  --color-light-outline-variant: #DCC0BF;
+  --color-light-inverse-surface: #392E2D;
+  --color-light-inverse-on-surface: #FFEDEC;
+  --color-light-inverse-primary: #FFB3B3;
+  --color-light-shadow: #000000;
+  --color-light-scrim: #000000;
+
+  /* Admin Banner Studio Palette */
+  --color-canvas: #F6F7F9;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #F0F2F5;
+  --color-ink: #111827;
+  --color-ink-muted: #4B5563;
+  --color-border-subtle: #E5E7EB;
+  --color-brand: #2563EB;
+  --color-brand-hover: #1D4ED8;
+  --color-brand-soft: #EFF6FF;
+  --color-banner-dark: #0F172A;
+  --color-banner-card: #1E293B;
+  --color-success: #047857;
+  --color-success-soft: #ECFDF5;
+
+  /* Fonts */
+  --font-display: "Cormorant Garamond", "Noto Sans Bengali", serif;
+  --font-headline: "Cormorant Garamond", "Noto Sans Bengali", serif;
+  --font-title: "Cormorant Garamond", "Noto Sans Bengali", serif;
+  --font-body: "Varela Round", "Noto Sans Bengali", sans-serif;
+  --font-label: "Red Hat Mono", "Noto Sans Bengali", monospace;
+  --font-sans-ui: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono-ui: "JetBrains Mono", monospace;
+
+  /* Spacing tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 32px;
+
+  /* Type scale */
+  --text-display-lg: 48px;
+  --text-display-lg--line-height: 54px;
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 42px;
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 34px;
+  --text-headline-md: 28px;
+  --text-headline-md--line-height: 34px;
+  --text-title-lg: 22px;
+  --text-title-lg--line-height: 28px;
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-label-lg: 15px;
+  --text-label-lg--line-height: 20px;
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+}
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+/* Tactile gingham picnic pattern */
+.bg-gingham-pattern {
+  background-color: #FFF8F7;
+  background-image:
+    linear-gradient(90deg, rgba(184, 41, 53, 0.72) 50%, transparent 50%),
+    linear-gradient(rgba(184, 41, 53, 0.72) 50%, transparent 50%);
+  background-size: 36px 36px;
+}
+
+/* Subtle damask wallpaper texture on deep burgundy */
+.bg-velvet-damask {
+  background-color: #5C1119;
+  background-image:
+    radial-gradient(circle at 25% 25%, rgba(255, 218, 217, 0.06) 2px, transparent 2.5px),
+    radial-gradient(circle at 75% 75%, rgba(255, 218, 217, 0.06) 2px, transparent 2.5px);
+  background-size: 40px 40px;
+}
+
+/* Wood wainscoting strip */
+.bg-wood-panel {
+  background-color: #3A1818;
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.18) 0px,
+    rgba(0, 0, 0, 0.18) 2px,
+    transparent 2px,
+    transparent 48px
+  );
+}
+
+/* Scalloped lace border */
+.lace-border-top {
+  background-image: radial-gradient(circle at 12px 0px, #FFF8F7 10px, transparent 11px);
+  background-size: 24px 14px;
+  background-repeat: repeat-x;
+  height: 14px;
+}
+
+.lace-border-bottom {
+  background-image: radial-gradient(circle at 12px 14px, #FFF8F7 10px, transparent 11px);
+  background-size: 24px 14px;
+  background-repeat: repeat-x;
+  height: 14px;
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.vinyl-spinning {
+  animation: spinSlow 6s linear infinite;
+}
+
+@keyframes floatGentle {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.float-gentle {
+  animation: floatGentle 3.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vinyl-spinning,
+  .float-gentle {
+    animation: none;
+  }
+}
+
+/* Soft floral & champagne gold ambient backdrop */
+.bg-floral-gold-backdrop {
+  background-color: #4E000E;
+  background-image:
+    radial-gradient(circle at 50% 35%, rgba(233, 219, 192, 0.16) 0%, rgba(78, 0, 14, 0.88) 70%),
+    url('https://lh3.googleusercontent.com/aida/ALJJyrDG_yXw9XZQgI6r92YNpDPd7JKzopvlCbymGch9viWLNGiISAlsnTWedceqoOnaF5FbybcT7e2tOA5O60cvzErjJ-b0jub1TpCwdZsF0St-M88gtIgJl670qgvbwip3DTX7Zj5d_5yynJph254QayP-lQBF11UGyQhXxCJMYKPyBiFkzNaemNWtuN7gmNlS8aG10903DK7r_gFN570plB0cPcDprp41my2xybFkEJlvdWoqMcrL07Gle6fpZxk');
+  background-size: cover;
+  background-position: center;
+}
+
+.gold-frame-border {
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  box-shadow: inset 0 0 0 1px rgba(247, 239, 226, 0.12);
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Ahad & Alu — Velvet Keepsake & Banner Studio",
+  "description": "An interactive Bengali romantic keepsake gift experience paired with a live Page Banner Studio and Global CMS control center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

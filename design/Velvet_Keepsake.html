@@ -1,0 +1,876 @@
+<!DOCTYPE html><html lang="bn"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ভালোবাসার উপহার — প্রিয় মানুষের জন্য</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4fdfa1e302be1797===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'parchment': '#F7EFE2',
+        'on-parchment': '#3A1818',
+        'gingham-red': '#B82935',
+        'velvet': '#5C1119',
+        'light-primary': '#4E000E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6E1620',
+        'light-on-primary-container': '#FFDAD9',
+        'light-secondary': '#845051',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFBBBB',
+        'light-on-secondary-container': '#7B4849',
+        'light-tertiary': '#00282A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#003F42',
+        'light-on-tertiary-container': '#B8ECEF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#231919',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#E9D6D5',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EF',
+        'light-surface-container': '#FDE9E9',
+        'light-surface-container-high': '#F7E4E3',
+        'light-surface-container-highest': '#F2DEDD',
+        'light-on-surface': '#231919',
+        'light-surface-variant': '#F9DCDB',
+        'light-on-surface-variant': '#564242',
+        'light-outline': '#897171',
+        'light-outline-variant': '#DCC0BF',
+        'light-inverse-surface': '#392E2D',
+        'light-inverse-on-surface': '#FFEDEC',
+        'light-inverse-primary': '#FFB3B3',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB3B3',
+        'dark-on-primary': '#630D19',
+        'dark-primary-container': '#6E1620',
+        'dark-on-primary-container': '#FFDAD9',
+        'dark-secondary': '#F9B5B5',
+        'dark-on-secondary': '#4E2325',
+        'dark-secondary-container': '#69393A',
+        'dark-on-secondary-container': '#E6A4A5',
+        'dark-tertiary': '#9CD0D3',
+        'dark-on-tertiary': '#003739',
+        'dark-tertiary-container': '#003F42',
+        'dark-on-tertiary-container': '#B8ECEF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1111',
+        'dark-on-background': '#F2DEDD',
+        'dark-surface': '#1A1111',
+        'dark-surface-dim': '#1A1111',
+        'dark-surface-bright': '#423636',
+        'dark-surface-container-lowest': '#150C0C',
+        'dark-surface-container-low': '#231919',
+        'dark-surface-container': '#271D1D',
+        'dark-surface-container-high': '#322727',
+        'dark-surface-container-highest': '#3E3232',
+        'dark-on-surface': '#F2DEDD',
+        'dark-surface-variant': '#564242',
+        'dark-on-surface-variant': '#DCC0BF',
+        'dark-outline': '#A48B8A',
+        'dark-outline-variant': '#564242',
+        'dark-inverse-surface': '#F2DEDD',
+        'dark-inverse-on-surface': '#392E2D',
+        'dark-inverse-primary': '#A13C43',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Varela Round"', 'sans-serif'],
+        'label': ['"Red Hat Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Varela+Round&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style data-stitch-original-css="a3757e2252d51b71===../../images/wedding_hero_florals.jpg">
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    /* Tactile gingham picnic pattern */
+    .bg-gingham-pattern {
+      background-color: #FFF8F7;
+      background-image:
+        linear-gradient(90deg, rgba(184, 41, 53, 0.72) 50%, transparent 50%),
+        linear-gradient(rgba(184, 41, 53, 0.72) 50%, transparent 50%);
+      background-size: 36px 36px;
+    }
+
+    /* Subtle damask wallpaper texture on deep burgundy */
+    .bg-velvet-damask {
+      background-color: #5C1119;
+      background-image:
+        radial-gradient(circle at 25% 25%, rgba(255, 218, 217, 0.06) 2px, transparent 2.5px),
+        radial-gradient(circle at 75% 75%, rgba(255, 218, 217, 0.06) 2px, transparent 2.5px);
+      background-size: 40px 40px;
+    }
+
+    /* Wood wainscoting strip */
+    .bg-wood-panel {
+      background-color: #3A1818;
+      background-image: repeating-linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.18) 0px,
+        rgba(0, 0, 0, 0.18) 2px,
+        transparent 2px,
+        transparent 48px
+      );
+    }
+
+    /* Scalloped lace border */
+    .lace-border-top {
+      background-image: radial-gradient(circle at 12px 0px, #FFF8F7 10px, transparent 11px);
+      background-size: 24px 14px;
+      background-repeat: repeat-x;
+      height: 14px;
+    }
+    .lace-border-bottom {
+      background-image: radial-gradient(circle at 12px 14px, #FFF8F7 10px, transparent 11px);
+      background-size: 24px 14px;
+      background-repeat: repeat-x;
+      height: 14px;
+    }
+
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .vinyl-spinning {
+      animation: spinSlow 6s linear infinite;
+    }
+
+    @keyframes floatGentle {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .float-gentle {
+      animation: floatGentle 3.6s ease-in-out infinite;
+    }
+
+    /* Soft floral & champagne gold ambient backdrop */
+    .bg-floral-gold-backdrop {
+      background-color: #4E000E;
+      background-image:
+        radial-gradient(circle at 50% 35%, rgba(233, 219, 192, 0.16) 0%, rgba(78, 0, 14, 0.88) 70%),
+        url('https://lh3.googleusercontent.com/aida/ALJJyrDG_yXw9XZQgI6r92YNpDPd7JKzopvlCbymGch9viWLNGiISAlsnTWedceqoOnaF5FbybcT7e2tOA5O60cvzErjJ-b0jub1TpCwdZsF0St-M88gtIgJl670qgvbwip3DTX7Zj5d_5yynJph254QayP-lQBF11UGyQhXxCJMYKPyBiFkzNaemNWtuN7gmNlS8aG10903DK7r_gFN570plB0cPcDprp41my2xybFkEJlvdWoqMcrL07Gle6fpZxk');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .gold-frame-border {
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      box-shadow: inset 0 0 0 1px rgba(247, 239, 226, 0.12);
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-on-parchment">
+
+  <div class="min-h-screen w-full bg-floral-gold-backdrop flex flex-col items-center justify-center p-gutter-md lg:p-gutter-xl">
+
+    <!-- Main 16:9 Interactive Keepsake Stage -->
+    <main class="w-full max-w-6xl rounded-xl overflow-hidden shadow-2xl gold-frame-border bg-velvet relative flex flex-col min-h-[640px]">
+
+      <!-- Subtle Top Chapter Bar -->
+      <header class="relative z-20 flex flex-wrap items-center justify-between gap-gutter-sm px-gutter-lg py-gutter-sm bg-velvet/95 border-b border-light-on-primary/15">
+        <div class="flex items-center gap-gutter-sm">
+          <img id="header-avatar" src="https://lh3.googleusercontent.com/aida/ALJJyrBLz7eLWieahrdEkRBHDTluQulTvdCxthGcH-X-BePesJtuoKUuyvSWHnuZ9P6E5zoNHEDf6EEKGRAsdfLgxOlgZhznp8X6_E8NVRQXFum5PR3M3FxNqA-L4vv9zcY8s04_jzALBnuLQadLxpmSyGIBBbLR8jMpBGej1x0RLxEr9zTzkL6p2Js8TdlI_gUZVlqAviJjBhfODf23isb7XLldv3Ojnr0Rtx-g9sG40qSHwGEV1SbLW3cIkJy9j-4" alt="প্রোফাইল ছবি" class="w-8 h-8 rounded-full object-cover border border-light-on-primary-container/60" data-stitch-original-src="dc634fa2338ad92d===../../images/romantic_polaroid_1.jpg">
+          <span id="header-brand-name" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container tracking-wider">Ahad &amp; Alu • ভালোবাসার স্মৃতি</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <nav aria-label="উপহারের পাতাসমূহ" class="flex flex-wrap items-center gap-gutter-xs">
+            <button type="button" onclick="showView(&#39;opening&#39;)" data-nav="opening" class="nav-pill px-gutter-sm py-gutter-xs rounded-full font-body text-body-md text-light-on-primary-container hover:bg-light-primary-container transition-colors duration-state-change">প্রচ্ছদ</button>
+            <button type="button" onclick="showView(&#39;hub&#39;)" data-nav="hub" class="nav-pill px-gutter-sm py-gutter-xs rounded-full font-body text-body-md text-light-on-primary-container hover:bg-light-primary-container transition-colors duration-state-change">উপহার</button>
+            <button type="button" onclick="showView(&#39;flowers&#39;)" data-nav="flowers" class="nav-pill px-gutter-sm py-gutter-xs rounded-full font-body text-body-md text-light-on-primary-container hover:bg-light-primary-container transition-colors duration-state-change">ফুল</button>
+            <button type="button" onclick="showView(&#39;letter&#39;)" data-nav="letter" class="nav-pill px-gutter-sm py-gutter-xs rounded-full font-body text-body-md text-light-on-primary-container hover:bg-light-primary-container transition-colors duration-state-change">চিঠি</button>
+            <button type="button" onclick="showView(&#39;music&#39;)" data-nav="music" class="nav-pill px-gutter-sm py-gutter-xs rounded-full font-body text-body-md text-light-on-primary-container hover:bg-light-primary-container transition-colors duration-state-change">গান</button>
+            <button type="button" onclick="showView(&#39;scrapbook&#39;)" data-nav="scrapbook" class="nav-pill px-gutter-sm py-gutter-xs rounded-full font-body text-body-md text-light-on-primary-container hover:bg-light-primary-container transition-colors duration-state-change">স্মৃতি</button>
+          </nav>
+
+          <button id="account-mode-btn" type="button" onclick="openAccountAccess()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-parchment text-on-parchment border border-light-outline-variant font-body text-label-sm hover:bg-light-surface-container-high transition-colors">
+            <span id="account-mode-icon" class="material-symbols-outlined text-body-md" aria-hidden="true">lock</span>
+            <span id="account-mode-label">অ্যাডমিন</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- ========================================================= -->
+      <!-- SCENE 1: OPENING ("তুমি কি দেখতে চাও?")                   -->
+      <!-- ========================================================= -->
+      <section id="view-opening" class="scene-view relative flex-1 flex flex-col items-center justify-center p-gutter-xl bg-velvet-damask overflow-hidden">
+        <!-- Soft floral backdrop overlay inside stage -->
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDG_yXw9XZQgI6r92YNpDPd7JKzopvlCbymGch9viWLNGiISAlsnTWedceqoOnaF5FbybcT7e2tOA5O60cvzErjJ-b0jub1TpCwdZsF0St-M88gtIgJl670qgvbwip3DTX7Zj5d_5yynJph254QayP-lQBF11UGyQhXxCJMYKPyBiFkzNaemNWtuN7gmNlS8aG10903DK7r_gFN570plB0cPcDprp41my2xybFkEJlvdWoqMcrL07Gle6fpZxk" alt aria-hidden="true" class="absolute inset-0 w-full h-full object-cover opacity-20 pointer-events-none" data-stitch-original-src="a3757e2252d51b71===../../images/wedding_hero_florals.jpg">
+        <!-- Gold hairline inner frame -->
+        <div class="absolute inset-4 rounded-lg gold-frame-border pointer-events-none"></div>
+
+        <!-- Corner botanical accents with gold ring -->
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4whct68x2MIyCcywNvzNJ0ry62VlXTdVG5uXWGukR952Zw02k5xhnrJgZWlasTZ_7loCNhaY2A79RlXwTrhToNhkwc9qmC1XKM9uD35CmaFhXhyIm8mLJ7CVa-tW5P16mXsV_Ia-vNJrJ1C7D4PsRL2xjhjOBmndcjHrdScTShJ-Kawl6w5Tjh9pAp3Dib6HOgrYsgeG3VBAucfyj-fQdTNIGCyyT6RvhK8Y0v1653tRclYU" alt="গোলাপের তোড়া" class="hidden md:block absolute -top-6 -left-6 w-44 h-44 object-cover rounded-full border-2 border-parchment/40 opacity-85 pointer-events-none shadow-lg" data-stitch-original-src="392acc2f0441304e===../../images/rose_bouquet.jpg">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAjN_Yy7D5gH3hpr-szNkjtJ2K2_ZJWwruQvCSribeDMC_j5wo2HP4dUyyAwrP1xlogU6tBg5927I29bkYfWHNep_2CRAY1hmUXA2wFPSMUpO-_fa-K38qWGBW8jtPcCKtBgN4C8PIvQkQQA17WIunl3qRu9CmfNuvomuc96q5B5tI1yGPDbQonJHcZxVfpArn0A5cRoJvnJjz1ibBU1CVZByfgs1sW3LRpaXucM4-1-3ZQ3s0" alt="টকটকে লাল লিলি ফুল" class="hidden md:block absolute -bottom-6 -right-6 w-48 h-48 object-cover rounded-full border-2 border-parchment/40 opacity-85 pointer-events-none shadow-lg" data-stitch-original-src="f310cd924782cb81===../../images/crimson_lily.jpg">
+
+        <!-- Aesthetic Couple Crest Watermark -->
+        <div class="relative z-10 text-center mb-gutter-md">
+          <p class="font-display italic text-headline-md text-parchment tracking-wide">
+            Ahad <span class="text-light-on-primary-container">&amp;</span> Alu
+          </p>
+          <div class="w-24 h-px bg-parchment/40 mx-auto mt-gutter-xs"></div>
+        </div>
+
+        <div class="relative z-10 flex flex-col items-center">
+          <!-- Hanging twine bow -->
+          <svg width="96" height="44" viewBox="0 0 96 44" fill="none" aria-hidden="true" class="-mb-2 z-10">
+            <path d="M48 40 C36 22, 16 14, 14 26 C12 36, 36 36, 48 40 Z" stroke="#E9D6D5" stroke-width="2.5" fill="none"></path>
+            <path d="M48 40 C60 22, 80 14, 82 26 C84 36, 60 36, 48 40 Z" stroke="#E9D6D5" stroke-width="2.5" fill="none"></path>
+            <path d="M48 40 L48 4" stroke="#E9D6D5" stroke-width="2"></path>
+            <circle cx="48" cy="40" r="3.5" fill="#E9D6D5"></circle>
+          </svg>
+
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-parchment text-on-parchment rounded-sm border border-light-outline-variant px-gutter-xl py-section shadow-2xl max-w-md w-full text-center relative">
+            <div class="w-3 h-3 rounded-full bg-velvet mx-auto mb-gutter-md border border-light-outline"></div>
+            <header class="mb-gutter-lg">
+              <h1 data-design-text-token="headline-lg" class="font-headline italic text-headline-lg text-on-parchment text-balance">
+                তুমি কি এটা দেখতে চাও?
+              </h1>
+              <p id="no-tease-msg" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-gutter-sm min-h-[20px]">
+                শুধু তোমার জন্যই বিশেষ কিছু বানিয়েছি।
+              </p>
+            </header>
+
+            <footer class="flex flex-col sm:flex-row items-center justify-center gap-gutter-md">
+              <button type="button" onclick="showView(&#39;hub&#39;)" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-36 inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-sm bg-light-primary text-light-on-primary border border-light-primary shadow-md hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-95 transition-transform duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg">হ্যাঁ</span>
+              </button>
+
+              <button id="btn-no-tease" type="button" onclick="teaseNoButton()" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-36 inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-sm bg-light-surface-container-highest text-on-parchment border border-light-outline-variant shadow-sm hover:bg-light-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-95 transition-transform duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg">না</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- SCENE 2: GINGHAM HUB ("এগুলো তোমার জন্য — খুলে দেখো")    -->
+      <!-- ========================================================= -->
+      <section id="view-hub" class="scene-view hidden relative flex-1 flex flex-col justify-between bg-gingham-pattern overflow-hidden">
+        <div class="lace-border-top w-full"></div>
+
+        <div class="flex-1 flex flex-col items-center justify-center px-gutter-lg py-gutter-lg">
+          <!-- Title Pill on Gingham -->
+          <div class="bg-parchment/95 text-on-parchment px-gutter-xl py-gutter-md rounded-xl border border-light-outline-variant shadow-lg text-center mb-gutter-xl">
+            <h1 data-design-text-token="display-lg" class="font-display italic text-display-lg-mobile md:text-display-lg text-light-primary">
+              এগুলো তোমার জন্য
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-parchment mt-gutter-xs">
+              খুলে দেখো তো :D
+            </p>
+          </div>
+
+          <!-- 4 Clickable Keepsake Doilies -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg w-full max-w-5xl items-stretch">
+
+            <!-- Gift 1: Flowers -->
+            <div role="button" tabindex="0" onclick="showView(&#39;flowers&#39;)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;)showView(&#39;flowers&#39;)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-parchment text-on-parchment rounded-xl border-2 border-dashed border-light-outline-variant p-gutter-md shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-transform duration-state-change ease-state-change cursor-pointer flex flex-col items-center text-center justify-between">
+              <div class="w-28 h-28 rounded-full overflow-hidden border-2 border-light-surface-container-highest mb-gutter-sm shadow-inner">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4whct68x2MIyCcywNvzNJ0ry62VlXTdVG5uXWGukR952Zw02k5xhnrJgZWlasTZ_7loCNhaY2A79RlXwTrhToNhkwc9qmC1XKM9uD35CmaFhXhyIm8mLJ7CVa-tW5P16mXsV_Ia-vNJrJ1C7D4PsRL2xjhjOBmndcjHrdScTShJ-Kawl6w5Tjh9pAp3Dib6HOgrYsgeG3VBAucfyj-fQdTNIGCyyT6RvhK8Y0v1653tRclYU" alt="গোলাপি গোলাপের তোড়া" class="w-full h-full object-cover" data-stitch-original-src="392acc2f0441304e===../../images/rose_bouquet.jpg">
+              </div>
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-headline italic text-title-lg text-light-primary">মিষ্টি ফুল</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">ফুলের তোড়া ও চিরকুট</p>
+              </div>
+            </div>
+
+            <!-- Gift 2: Love Letter -->
+            <div role="button" tabindex="0" onclick="showView(&#39;letter&#39;)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;)showView(&#39;letter&#39;)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-parchment text-on-parchment rounded-xl border-2 border-dashed border-light-outline-variant p-gutter-md shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-transform duration-state-change ease-state-change cursor-pointer flex flex-col items-center text-center justify-between">
+              <div class="w-28 h-28 rounded-full bg-light-primary-container flex items-center justify-center mb-gutter-sm shadow-inner border-2 border-light-surface-container-highest">
+                <span class="material-symbols-outlined text-light-on-primary text-display-lg" style="font-variation-settings: &#39;FILL&#39; 1;">mail</span>
+              </div>
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-headline italic text-title-lg text-light-primary">ভালোবাসার চিঠি</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">যত্নে মোড়ানো খাম</p>
+              </div>
+            </div>
+
+            <!-- Gift 3: Song & Camera -->
+            <div role="button" tabindex="0" onclick="showView(&#39;music&#39;)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;)showView(&#39;music&#39;)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-parchment text-on-parchment rounded-xl border-2 border-dashed border-light-outline-variant p-gutter-md shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-transform duration-state-change ease-state-change cursor-pointer flex flex-col items-center text-center justify-between">
+              <div class="w-28 h-28 rounded-full overflow-hidden border-2 border-light-surface-container-highest mb-gutter-sm shadow-inner">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAGFjzenLgfXVoQ4RXpOZ6PeDi0Y_LxYa03tPuETSmDU_LxZEa2_va-W3BpJAO_0srG9BJe4yklOYv7kc_WX7kyXzklsMYvMQJwapS_dF8GsWtq-jRSnEfk96E1F7RmAC2VSN8OYIO83sEDvd5BH39Es1jCzxNbvOVfBBoKjOrKkLIfqEofdcokNWtzfuPjlttuIb8071HU7BRB3tnjCF3LyQehZ0DvxVRPG33Qzxmz6dA3uCI9234" alt="পুরনো আমলের ৩৫ মিমি ক্যামেরা" class="w-full h-full object-cover" data-stitch-original-src="5f57e5041decb167===../../images/vintage_camera.jpg">
+              </div>
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-headline italic text-title-lg text-light-primary">আমাদের গান</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">সুর আর ফটোস্ট্রিপ</p>
+              </div>
+            </div>
+
+            <!-- Gift 4: Scrapbook -->
+            <div role="button" tabindex="0" onclick="showView(&#39;scrapbook&#39;)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;)showView(&#39;scrapbook&#39;)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-parchment text-on-parchment rounded-xl border-2 border-dashed border-light-outline-variant p-gutter-md shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-transform duration-state-change ease-state-change cursor-pointer flex flex-col items-center text-center justify-between">
+              <div class="w-28 h-28 rounded-full overflow-hidden border-2 border-light-surface-container-highest mb-gutter-sm shadow-inner">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBLz7eLWieahrdEkRBHDTluQulTvdCxthGcH-X-BePesJtuoKUuyvSWHnuZ9P6E5zoNHEDf6EEKGRAsdfLgxOlgZhznp8X6_E8NVRQXFum5PR3M3FxNqA-L4vv9zcY8s04_jzALBnuLQadLxpmSyGIBBbLR8jMpBGej1x0RLxEr9zTzkL6p2Js8TdlI_gUZVlqAviJjBhfODf23isb7XLldv3Ojnr0Rtx-g9sG40qSHwGEV1SbLW3cIkJy9j-4" alt="হাসিমুখের সুন্দর মুহূর্ত" class="w-full h-full object-cover" data-stitch-original-src="dc634fa2338ad92d===../../images/romantic_polaroid_1.jpg">
+              </div>
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-headline italic text-title-lg text-light-primary">স্মৃতির খাতা</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">প্রিয় সব মুহূর্ত</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="px-gutter-lg pb-gutter-md flex items-center justify-between">
+          <button type="button" onclick="showView(&#39;opening&#39;)" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-parchment text-on-parchment border border-light-outline-variant shadow-md hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">ফিরে যাও</span>
+          </button>
+        </div>
+
+        <div class="lace-border-bottom w-full"></div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- SCENE 3: FLOWERS ("তোমার জন্য ফুল, আমার ভালোবাসা")        -->
+      <!-- ========================================================= -->
+      <section id="view-flowers" class="scene-view hidden relative flex-1 flex flex-col justify-between p-gutter-lg md:p-gutter-xl bg-velvet-damask">
+        <header class="text-center">
+          <h1 data-design-text-token="headline-lg" class="font-headline italic text-headline-lg-mobile md:text-headline-lg text-parchment">
+            তোমার জন্য ফুল, আমার ভালোবাসা
+          </h1>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-center my-gutter-md max-w-5xl mx-auto w-full">
+          <!-- Left Speech Bubbles -->
+          <div class="flex flex-col gap-gutter-md items-center md:items-end">
+            <div class="bg-parchment text-on-parchment px-gutter-md py-gutter-sm rounded-xl shadow-md border border-light-outline-variant max-w-xs text-center float-gentle">
+              <p data-design-text-token="body-md" class="font-body text-body-md">আমাকে ভালোবাসার জন্য ধন্যবাদ</p>
+            </div>
+            <div class="bg-parchment text-on-parchment px-gutter-md py-gutter-sm rounded-xl shadow-md border border-light-outline-variant max-w-xs text-center">
+              <p data-design-text-token="body-md" class="font-body text-body-md">তুমি পাশে থাকলেই আমি সবচেয়ে সুখী</p>
+            </div>
+            <div class="bg-parchment text-on-parchment px-gutter-md py-gutter-sm rounded-xl shadow-md border border-light-outline-variant max-w-xs text-center">
+              <p data-design-text-token="body-md" class="font-body text-body-md">একসাথে কাটুক আরও অসংখ্য সকাল</p>
+            </div>
+          </div>
+
+          <!-- Center Rose Bouquet Card -->
+          <div class="bg-parchment text-on-parchment p-gutter-md rounded-lg shadow-2xl border border-light-outline-variant flex flex-col items-center">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4whct68x2MIyCcywNvzNJ0ry62VlXTdVG5uXWGukR952Zw02k5xhnrJgZWlasTZ_7loCNhaY2A79RlXwTrhToNhkwc9qmC1XKM9uD35CmaFhXhyIm8mLJ7CVa-tW5P16mXsV_Ia-vNJrJ1C7D4PsRL2xjhjOBmndcjHrdScTShJ-Kawl6w5Tjh9pAp3Dib6HOgrYsgeG3VBAucfyj-fQdTNIGCyyT6RvhK8Y0v1653tRclYU" alt="নরম গোলাপি গোলাপের তোড়া" class="w-full h-64 object-cover rounded-md" data-stitch-original-src="392acc2f0441304e===../../images/rose_bouquet.jpg">
+            <p data-design-text-token="title-lg" class="font-headline italic text-title-lg text-light-primary mt-gutter-sm">তোমার জন্য হাতে বাছাই করা</p>
+          </div>
+
+          <!-- Right Speech Bubbles -->
+          <div class="flex flex-col gap-gutter-md items-center md:items-start">
+            <div class="bg-parchment text-on-parchment px-gutter-md py-gutter-sm rounded-xl shadow-md border border-light-outline-variant max-w-xs text-center">
+              <p data-design-text-token="body-md" class="font-body text-body-md">তোমাকে অনেক ভালোবাসি</p>
+            </div>
+            <div class="bg-parchment text-on-parchment px-gutter-md py-gutter-sm rounded-xl shadow-md border border-light-outline-variant max-w-xs text-center float-gentle">
+              <p data-design-text-token="body-md" class="font-body text-body-md">তোমার কাছেই আমার শান্তির ঠিকানা</p>
+            </div>
+            <div class="bg-parchment text-on-parchment px-gutter-md py-gutter-sm rounded-xl shadow-md border border-light-outline-variant max-w-xs text-center">
+              <p data-design-text-token="body-md" class="font-body text-body-md">আমার পুরো মনটা শুধুই তোমার</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between">
+          <button type="button" onclick="showView(&#39;hub&#39;)" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-parchment text-on-parchment border border-light-outline-variant shadow-md hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">ফিরে যাও</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- SCENE 4: LOVE LETTER ("প্রিয় ভালোবাসা")                    -->
+      <!-- ========================================================= -->
+      <section id="view-letter" class="scene-view hidden relative flex-1 flex flex-col justify-between bg-velvet-damask">
+        <div class="flex-1 flex flex-col items-center justify-center p-gutter-lg md:p-gutter-xl relative z-10">
+
+          <!-- Envelope & Letter Container -->
+          <div class="w-full max-w-2xl bg-parchment text-on-parchment rounded-md shadow-2xl border border-light-outline-variant p-gutter-xl relative">
+            <!-- Decorative hearts row -->
+            <div class="flex items-center justify-between mb-gutter-md border-b border-light-outline-variant pb-gutter-sm">
+              <div class="flex items-center gap-gutter-xs text-gingham-red">
+                <span class="material-symbols-outlined text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">ভালোবাসার চিঠি</span>
+              <div class="flex items-center gap-gutter-xs text-gingham-red">
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span>
+                <span class="material-symbols-outlined text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span>
+              </div>
+            </div>
+
+            <div id="letter-sealed" class="hidden text-center py-gutter-xl">
+              <span class="material-symbols-outlined text-light-primary text-display-lg mb-gutter-sm" style="font-variation-settings: &#39;FILL&#39; 1;">mark_email_unread</span>
+              <h2 data-design-text-token="headline-md" class="font-headline italic text-headline-md text-light-primary mb-gutter-sm">তোমার জন্য সিল করা একটি চিঠি</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mb-gutter-lg">খামের সিল ভেঙে চিঠিটি পড়তে নিচে চাপ দাও।</p>
+              <button type="button" onclick="toggleLetter(true)" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors">
+                <span data-design-text-token="label-lg">খাম খোলো</span>
+              </button>
+            </div>
+
+            <div id="letter-open" class="text-center space-y-gutter-md">
+              <h1 data-design-text-token="headline-lg" class="font-headline italic text-headline-lg text-light-primary">
+                প্রিয়, আমার ভালোবাসা
+              </h1>
+              <p data-design-text-token="title-lg" class="font-headline italic text-title-lg text-on-parchment max-w-prose mx-auto text-pretty leading-relaxed">
+                তুমি যা কিছু করো তার সবকিছুর জন্য আমি সত্যিই কৃতজ্ঞ—যেভাবে তুমি খেয়াল রাখো, পাশে থাকো, আর কঠিন সময়েও হাত ছাড়ো না। নিজের মতো করে এত ধৈর্য আর ভালোবাসা দেওয়ার জন্য ধন্যবাদ। তোমাকে হৃদয়ে পেয়ে প্রতিটি দিন আরও উষ্ণ লাগে, আর আশা করি এভাবেই পাশাপাশি থেকে আমরা নতুন নতুন স্মৃতি গড়ে যাব।
+              </p>
+              <div class="pt-gutter-sm flex items-center justify-center gap-gutter-md">
+                <span data-design-text-token="title-lg" class="font-headline italic text-title-lg text-light-primary">— চিরকাল তোমারই</span>
+                <button type="button" onclick="toggleLetter(false)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-highest text-on-parchment border border-light-outline-variant font-body text-label-sm hover:bg-light-surface-container-high transition-colors">
+                  খাম বন্ধ করো
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Wood paneling footer strip with Back button -->
+        <div class="bg-wood-panel px-gutter-lg py-gutter-md flex items-center justify-between border-t border-light-on-primary/15">
+          <button type="button" onclick="showView(&#39;hub&#39;)" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-parchment text-on-parchment border border-light-outline-variant shadow-md hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">ফিরে যাও</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- SCENE 5: OUR SONG & CAMERA ("এই গানের মতোই সুন্দর")        -->
+      <!-- ========================================================= -->
+      <section id="view-music" class="scene-view hidden relative flex-1 flex flex-col justify-between bg-velvet-damask">
+        <div class="flex-1 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center p-gutter-lg md:p-gutter-xl max-w-6xl mx-auto w-full">
+
+          <!-- Left Column: Note + Interactive Vinyl Player -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg items-center lg:items-start">
+            <article class="bg-parchment text-on-parchment p-gutter-lg rounded-md shadow-xl border border-light-outline-variant w-full">
+              <h1 data-design-text-token="headline-md" class="font-headline italic text-headline-md text-light-primary mb-gutter-xs">
+                প্রিয়, আমার ভালোবাসা
+              </h1>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-parchment">
+                এই গানের সুরের মতোই তুমি ভীষণ সুন্দর।
+              </p>
+            </article>
+
+            <!-- Vinyl Record Player Card -->
+            <div class="bg-parchment text-on-parchment p-gutter-lg rounded-xl shadow-xl border border-light-outline-variant w-full flex items-center gap-gutter-lg">
+              <!-- Spinning Vinyl Disc -->
+              <div id="vinyl-disc" class="w-24 h-24 rounded-full bg-light-on-surface flex items-center justify-center shrink-0 shadow-lg border-4 border-light-outline">
+                <div class="w-9 h-9 rounded-full bg-light-primary flex items-center justify-center border-2 border-parchment">
+                  <div class="w-2.5 h-2.5 rounded-full bg-parchment"></div>
+                </div>
+              </div>
+
+              <div class="flex-1 min-w-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">সাইড এ • ট্র্যাক ০১</span>
+                <h2 data-design-text-token="title-lg" class="font-headline italic text-title-lg text-light-primary">আমাদের প্রিয় সুর</h2>
+                <div class="mt-gutter-sm flex items-center gap-gutter-sm">
+                  <button id="btn-play-song" type="button" onclick="toggleSong()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors">
+                    <span id="song-icon" class="material-symbols-outlined text-body-lg" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+                    <span id="song-label" data-design-text-token="label-lg">গান চালাও</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Vintage Camera & Photostrip -->
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg items-center">
+            <div class="bg-parchment p-gutter-sm rounded-md shadow-xl border border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAGFjzenLgfXVoQ4RXpOZ6PeDi0Y_LxYa03tPuETSmDU_LxZEa2_va-W3BpJAO_0srG9BJe4yklOYv7kc_WX7kyXzklsMYvMQJwapS_dF8GsWtq-jRSnEfk96E1F7RmAC2VSN8OYIO83sEDvd5BH39Es1jCzxNbvOVfBBoKjOrKkLIfqEofdcokNWtzfuPjlttuIb8071HU7BRB3tnjCF3LyQehZ0DvxVRPG33Qzxmz6dA3uCI9234" alt="পুরনো আমলের সিলভার ৩৫ মিমি ক্যামেরা" class="w-full h-56 object-cover rounded-sm" data-stitch-original-src="5f57e5041decb167===../../images/vintage_camera.jpg">
+              <p data-design-text-token="title-lg" class="font-headline italic text-title-lg text-light-primary text-center mt-gutter-xs">বন্দী করা স্মৃতি</p>
+            </div>
+
+            <!-- 3-Frame Photostrip -->
+            <div class="bg-parchment p-gutter-sm rounded-sm shadow-2xl border border-light-outline-variant flex flex-col gap-gutter-sm max-w-xs mx-auto w-full">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBLz7eLWieahrdEkRBHDTluQulTvdCxthGcH-X-BePesJtuoKUuyvSWHnuZ9P6E5zoNHEDf6EEKGRAsdfLgxOlgZhznp8X6_E8NVRQXFum5PR3M3FxNqA-L4vv9zcY8s04_jzALBnuLQadLxpmSyGIBBbLR8jMpBGej1x0RLxEr9zTzkL6p2Js8TdlI_gUZVlqAviJjBhfODf23isb7XLldv3Ojnr0Rtx-g9sG40qSHwGEV1SbLW3cIkJy9j-4" alt="ক্যাফের মিষ্টি স্মৃতি" class="w-full h-24 object-cover rounded-sm" data-stitch-original-src="dc634fa2338ad92d===../../images/romantic_polaroid_1.jpg">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNL79-vIWg9NtgMD1lpsMJgb70oQJ7PDhyWpaCuStuZrKRBS1kp4J266DRwjcu8SFdvm5d5zHUBv67Ftu2ZdQv2JVUXL_U9d6x9cFAfjcdDtI1-K20Nz2mpCm9DpDgi7QjOKL_KA0k3YJjsb9u-hi0GSsXZgM25BoePeDvHjU9OBpsV4PdnkYwmTnW1ey3k-03uGAqaaXJFnAWNJk4f28kayVP8z5BXHTQn2Ye7xa7V3ICOTRX85KVHH2nDk4" alt="পিকনিক ও কফির স্মৃতি" class="w-full h-24 object-cover rounded-sm" data-stitch-original-src="b20c12baf13f150c===../../images/romantic_polaroid_2.jpg">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAjN_Yy7D5gH3hpr-szNkjtJ2K2_ZJWwruQvCSribeDMC_j5wo2HP4dUyyAwrP1xlogU6tBg5927I29bkYfWHNep_2CRAY1hmUXA2wFPSMUpO-_fa-K38qWGBW8jtPcCKtBgN4C8PIvQkQQA17WIunl3qRu9CmfNuvomuc96q5B5tI1yGPDbQonJHcZxVfpArn0A5cRoJvnJjz1ibBU1CVZByfgs1sW3LRpaXucM4-1-3ZQ3s0" alt="টকটকে লাল লিলি ফুল" class="w-full h-24 object-cover rounded-sm" data-stitch-original-src="f310cd924782cb81===../../images/crimson_lily.jpg">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant text-center">১২ • ১০ • চিরদিন</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="bg-wood-panel px-gutter-lg py-gutter-md flex items-center justify-between border-t border-light-on-primary/15">
+          <button type="button" onclick="showView(&#39;hub&#39;)" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-parchment text-on-parchment border border-light-outline-variant shadow-md hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">ফিরে যাও</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- SCENE 6: SCRAPBOOK ("আমার জীবনের ভালোবাসা")               -->
+      <!-- ========================================================= -->
+      <section id="view-scrapbook" class="scene-view hidden relative flex-1 flex flex-col justify-between bg-gingham-pattern">
+        <div class="lace-border-top w-full"></div>
+
+        <div class="flex-1 flex flex-col items-center justify-center p-gutter-lg md:p-gutter-xl">
+          <div class="bg-parchment/95 text-on-parchment px-gutter-xl py-gutter-sm rounded-xl border border-light-outline-variant shadow-md mb-gutter-lg text-center">
+            <h1 data-design-text-token="headline-lg" class="font-headline italic text-headline-lg text-light-primary">
+              আমার জীবনের ভালোবাসা
+            </h1>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg max-w-5xl w-full items-stretch">
+            <article class="bg-parchment text-on-parchment p-gutter-md rounded-sm shadow-xl border border-light-outline-variant flex flex-col justify-between">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBLz7eLWieahrdEkRBHDTluQulTvdCxthGcH-X-BePesJtuoKUuyvSWHnuZ9P6E5zoNHEDf6EEKGRAsdfLgxOlgZhznp8X6_E8NVRQXFum5PR3M3FxNqA-L4vv9zcY8s04_jzALBnuLQadLxpmSyGIBBbLR8jMpBGej1x0RLxEr9zTzkL6p2Js8TdlI_gUZVlqAviJjBhfODf23isb7XLldv3Ojnr0Rtx-g9sG40qSHwGEV1SbLW3cIkJy9j-4" alt="একসাথে হাসির মুহূর্ত" class="w-full h-56 object-cover rounded-sm mb-gutter-sm" data-stitch-original-src="dc634fa2338ad92d===../../images/romantic_polaroid_1.jpg">
+              <p data-design-text-token="title-lg" class="font-headline italic text-title-lg text-light-primary text-center">আমার সবচেয়ে প্রিয় হাসি</p>
+            </article>
+
+            <article class="bg-parchment text-on-parchment p-gutter-md rounded-sm shadow-xl border border-light-outline-variant flex flex-col justify-between">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNL79-vIWg9NtgMD1lpsMJgb70oQJ7PDhyWpaCuStuZrKRBS1kp4J266DRwjcu8SFdvm5d5zHUBv67Ftu2ZdQv2JVUXL_U9d6x9cFAfjcdDtI1-K20Nz2mpCm9DpDgi7QjOKL_KA0k3YJjsb9u-hi0GSsXZgM25BoePeDvHjU9OBpsV4PdnkYwmTnW1ey3k-03uGAqaaXJFnAWNJk4f28kayVP8z5BXHTQn2Ye7xa7V3ICOTRX85KVHH2nDk4" alt="একসাথে পিকনিকের কফি" class="w-full h-56 object-cover rounded-sm mb-gutter-sm" data-stitch-original-src="b20c12baf13f150c===../../images/romantic_polaroid_2.jpg">
+              <p data-design-text-token="title-lg" class="font-headline italic text-title-lg text-light-primary text-center">তোমার সাথে শান্ত সকাল</p>
+            </article>
+
+            <article class="bg-parchment text-on-parchment p-gutter-md rounded-sm shadow-xl border border-light-outline-variant flex flex-col justify-between">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4whct68x2MIyCcywNvzNJ0ry62VlXTdVG5uXWGukR952Zw02k5xhnrJgZWlasTZ_7loCNhaY2A79RlXwTrhToNhkwc9qmC1XKM9uD35CmaFhXhyIm8mLJ7CVa-tW5P16mXsV_Ia-vNJrJ1C7D4PsRL2xjhjOBmndcjHrdScTShJ-Kawl6w5Tjh9pAp3Dib6HOgrYsgeG3VBAucfyj-fQdTNIGCyyT6RvhK8Y0v1653tRclYU" alt="তোমার জন্য গোলাপ" class="w-full h-56 object-cover rounded-sm mb-gutter-sm" data-stitch-original-src="392acc2f0441304e===../../images/rose_bouquet.jpg">
+              <p data-design-text-token="title-lg" class="font-headline italic text-title-lg text-light-primary text-center">সবসময় ও চিরকাল</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="px-gutter-lg pb-gutter-md flex items-center justify-between">
+          <button type="button" onclick="showView(&#39;hub&#39;)" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-parchment text-on-parchment border border-light-outline-variant shadow-md hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">ফিরে যাও</span>
+          </button>
+        </div>
+
+        <div class="lace-border-bottom w-full"></div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- SCENE 7: PROTECTED ADMIN ACCOUNT VIEW                     -->
+      <!-- ========================================================= -->
+      <section id="view-admin" class="scene-view hidden relative flex-1 flex flex-col justify-between bg-velvet-damask p-gutter-lg md:p-gutter-xl">
+        <div class="max-w-5xl w-full mx-auto space-y-gutter-lg">
+
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md bg-parchment text-on-parchment p-gutter-lg rounded-xl border border-light-outline-variant shadow-lg">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">সুরক্ষিত অ্যাডমিন অ্যাকাউন্ট</span>
+              <h1 data-design-text-token="headline-md" class="font-headline italic text-headline-md text-light-primary">পেজ কন্টেন্ট এডিটর</h1>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="button" onclick="showView(&#39;opening&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-highest text-on-parchment border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container-high transition-colors">
+                অতিথি হিসেবে দেখুন
+              </button>
+              <button type="button" onclick="lockAdmin()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">lock</span>
+                লগ আউট
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+            <!-- Profile Photo Editor -->
+            <div class="lg:col-span-4 bg-parchment text-on-parchment p-gutter-lg rounded-xl border border-light-outline-variant shadow-lg flex flex-col items-center text-center gap-gutter-md">
+              <h2 data-design-text-token="title-lg" class="font-headline italic text-title-lg text-light-primary">প্রোফাইল ছবি</h2>
+              <img id="admin-avatar-preview" src="https://lh3.googleusercontent.com/aida/ALJJyrBLz7eLWieahrdEkRBHDTluQulTvdCxthGcH-X-BePesJtuoKUuyvSWHnuZ9P6E5zoNHEDf6EEKGRAsdfLgxOlgZhznp8X6_E8NVRQXFum5PR3M3FxNqA-L4vv9zcY8s04_jzALBnuLQadLxpmSyGIBBbLR8jMpBGej1x0RLxEr9zTzkL6p2Js8TdlI_gUZVlqAviJjBhfODf23isb7XLldv3Ojnr0Rtx-g9sG40qSHwGEV1SbLW3cIkJy9j-4" alt="বর্তমান প্রোফাইল ছবি" class="w-32 h-32 rounded-full object-cover border-2 border-light-outline-variant shadow-md" data-stitch-original-src="dc634fa2338ad92d===../../images/romantic_polaroid_1.jpg">
+              <label for="admin-photo-input" class="px-gutter-lg py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-lg cursor-pointer hover:bg-light-primary-container transition-colors">
+                নতুন ছবি আপলোড করুন
+              </label>
+              <input id="admin-photo-input" type="file" accept="image/*" class="sr-only" onchange="updateAdminPhoto(event)">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">আপলোড করলে হেডার ও স্মৃতির পাতায় ছবি সাথে সাথে বদলে যাবে।</p>
+            </div>
+
+            <!-- Dynamic Text & Content Editor -->
+            <div class="lg:col-span-8 bg-parchment text-on-parchment p-gutter-lg rounded-xl border border-light-outline-variant shadow-lg space-y-gutter-md">
+              <h2 data-design-text-token="title-lg" class="font-headline italic text-title-lg text-light-primary">নাম ও ডায়নামিক লেখা পরিবর্তন</h2>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div>
+                  <label for="admin-brand-input" class="block font-body text-body-md text-on-parchment mb-gutter-xs">পেজের নাম</label>
+                  <input id="admin-brand-input" type="text" value="ভালোবাসার স্মৃতি" class="w-full rounded-sm border-light-outline-variant bg-light-surface text-light-on-surface text-body-md">
+                </div>
+                <div>
+                  <label for="admin-salutation-input" class="block font-body text-body-md text-on-parchment mb-gutter-xs">চিঠির সম্বোধন</label>
+                  <input id="admin-salutation-input" type="text" value="প্রিয়, আমার ভালোবাসা" class="w-full rounded-sm border-light-outline-variant bg-light-surface text-light-on-surface text-body-md">
+                </div>
+              </div>
+
+              <div>
+                <label for="admin-song-input" class="block font-body text-body-md text-on-parchment mb-gutter-xs">গানের শিরোনাম</label>
+                <input id="admin-song-input" type="text" value="আমাদের প্রিয় সুর" class="w-full rounded-sm border-light-outline-variant bg-light-surface text-light-on-surface text-body-md">
+              </div>
+
+              <div>
+                <label for="admin-letter-input" class="block font-body text-body-md text-on-parchment mb-gutter-xs">ভালোবাসার চিঠির মূল বার্তা</label>
+                <textarea id="admin-letter-input" rows="3" class="w-full rounded-sm border-light-outline-variant bg-light-surface text-light-on-surface text-body-md">তুমি যা কিছু করো তার সবকিছুর জন্য আমি সত্যিই কৃতজ্ঞ—যেভাবে তুমি খেয়াল রাখো, পাশে থাকো, আর কঠিন সময়েও হাত ছাড়ো না। নিজের মতো করে এত ধৈর্য আর ভালোবাসা দেওয়ার জন্য ধন্যবাদ।</textarea>
+              </div>
+
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span id="admin-save-msg" class="font-body text-body-md text-light-primary"></span>
+                <button type="button" onclick="applyAdminChanges()" class="px-gutter-lg py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors">
+                  পরিবর্তন সেভ করুন
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- PROTECTED ADMIN LOGIN MODAL                               -->
+      <!-- ========================================================= -->
+      <div id="admin-auth-modal" class="hidden fixed inset-0 z-50 bg-light-scrim/60 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="admin-modal-title">
+        <div class="bg-parchment text-on-parchment rounded-xl border border-light-outline-variant p-gutter-xl max-w-sm w-full shadow-2xl space-y-gutter-md text-center">
+          <span class="material-symbols-outlined text-light-primary text-display-lg" style="font-variation-settings: &#39;FILL&#39; 1;">admin_panel_settings</span>
+          <h2 id="admin-modal-title" class="font-headline italic text-headline-md text-light-primary">অ্যাডমিন লগইন</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">কন্টেন্ট এডিট করতে ৪ সংখ্যার পিন লিখুন (ডেমো পিন: 1234)</p>
+          <input id="admin-pin-input" type="password" maxlength="8" placeholder="পিন লিখুন..." class="w-full rounded-sm border-light-outline-variant bg-light-surface text-light-on-surface text-center text-body-lg">
+          <p id="admin-pin-error" class="text-body-md text-light-error min-h-[20px]"></p>
+          <div class="flex items-center justify-center gap-gutter-sm">
+            <button type="button" onclick="closeAuthModal()" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-highest text-on-parchment border border-light-outline-variant font-body text-label-lg">বাতিল</button>
+            <button type="button" onclick="verifyAdminPin()" class="px-gutter-lg py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container">আনলক করুন</button>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script>
+    const teaseLines = [
+      "সত্যিই? হ্যাঁ-তে ক্লিক করে দেখো, খুব সুন্দর লাগবে!",
+      "এই না-টা কিন্তু চলবে না! আমি জানি তুমি দেখতে চাও :)",
+      "প্লিজ? শুধু একবার ভেতরটা উঁকি দিয়ে দেখো না!"
+    ];
+    let teaseIdx = 0;
+    let isAdminUnlocked = false;
+
+    function openAccountAccess() {
+      if (isAdminUnlocked) {
+        showView('admin');
+      } else {
+        document.getElementById('admin-pin-input').value = '';
+        document.getElementById('admin-pin-error').textContent = '';
+        document.getElementById('admin-auth-modal').classList.remove('hidden');
+      }
+    }
+
+    function closeAuthModal() {
+      document.getElementById('admin-auth-modal').classList.add('hidden');
+    }
+
+    function verifyAdminPin() {
+      const pin = document.getElementById('admin-pin-input').value.trim();
+      if (pin === '1234' || pin === '১২৩৪') {
+        isAdminUnlocked = true;
+        document.getElementById('account-mode-icon').textContent = 'admin_panel_settings';
+        document.getElementById('account-mode-label').textContent = 'অ্যাডমিন প্যানেল';
+        closeAuthModal();
+        showView('admin');
+      } else {
+        document.getElementById('admin-pin-error').textContent = 'ভুল পিন! ডেমো পিন 1234 ব্যবহার করুন।';
+      }
+    }
+
+    function lockAdmin() {
+      isAdminUnlocked = false;
+      document.getElementById('account-mode-icon').textContent = 'lock';
+      document.getElementById('account-mode-label').textContent = 'অ্যাডমিন';
+      showView('opening');
+    }
+
+    function updateAdminPhoto(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        document.getElementById('admin-avatar-preview').src = e.target.result;
+        document.getElementById('header-avatar').src = e.target.result;
+        document.getElementById('admin-save-msg').textContent = 'প্রোফাইল ছবি আপডেট হয়েছে!';
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function applyAdminChanges() {
+      const brand = document.getElementById('admin-brand-input').value.trim();
+      const salutation = document.getElementById('admin-salutation-input').value.trim();
+      const songTitle = document.getElementById('admin-song-input').value.trim();
+      const letterBody = document.getElementById('admin-letter-input').value.trim();
+
+      if (brand) document.getElementById('header-brand-name').textContent = brand;
+      if (salutation) {
+        const letterH1 = document.querySelector('#letter-open h1');
+        if (letterH1) letterH1.textContent = salutation;
+      }
+      if (songTitle) {
+        const songH2 = document.querySelector('#view-music h2');
+        if (songH2) songH2.textContent = songTitle;
+      }
+      if (letterBody) {
+        const letterP = document.querySelector('#letter-open p');
+        if (letterP) letterP.textContent = letterBody;
+      }
+      document.getElementById('admin-save-msg').textContent = 'সব পরিবর্তন সেভ হয়েছে!';
+    }
+
+    function showView(viewId) {
+      document.querySelectorAll('.scene-view').forEach(el => {
+        el.classList.add('hidden');
+      });
+      const target = document.getElementById('view-' + viewId);
+      if (target) {
+        target.classList.remove('hidden');
+      }
+
+      document.querySelectorAll('.nav-pill').forEach(btn => {
+        if (btn.dataset.nav === viewId) {
+          btn.classList.add('bg-light-primary-container', 'text-light-on-primary');
+        } else {
+          btn.classList.remove('bg-light-primary-container', 'text-light-on-primary');
+        }
+      });
+    }
+
+    function teaseNoButton() {
+      const msg = document.getElementById('no-tease-msg');
+      msg.textContent = teaseLines[teaseIdx % teaseLines.length];
+      teaseIdx++;
+    }
+
+    function toggleLetter(open) {
+      const sealed = document.getElementById('letter-sealed');
+      const openEl = document.getElementById('letter-open');
+      if (open) {
+        sealed.classList.add('hidden');
+        openEl.classList.remove('hidden');
+      } else {
+        openEl.classList.add('hidden');
+        sealed.classList.remove('hidden');
+      }
+    }
+
+    let isPlaying = false;
+    let audioCtx = null;
+    let melodyTimer = null;
+
+    function playGentleNote(freq) {
+      if (!audioCtx) return;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+      gain.gain.setValueAtTime(0.06, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.9);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + 0.95);
+    }
+
+    function toggleSong() {
+      const disc = document.getElementById('vinyl-disc');
+      const icon = document.getElementById('song-icon');
+      const label = document.getElementById('song-label');
+
+      isPlaying = !isPlaying;
+      if (isPlaying) {
+        disc.classList.add('vinyl-spinning');
+        icon.textContent = 'pause';
+        label.textContent = 'গান থামাও';
+
+        try {
+          const AudioContext = window.AudioContext || window.webkitAudioContext;
+          if (!audioCtx) audioCtx = new AudioContext();
+          if (audioCtx.state === 'suspended') audioCtx.resume();
+          const notes = [392.00, 493.88, 587.33, 659.25, 587.33, 493.88];
+          let step = 0;
+          playGentleNote(notes[0]);
+          melodyTimer = setInterval(() => {
+            step = (step + 1) % notes.length;
+            playGentleNote(notes[step]);
+          }, 700);
+        } catch (e) {}
+      } else {
+        disc.classList.remove('vinyl-spinning');
+        icon.textContent = 'play_arrow';
+        label.textContent = 'গান চালাও';
+        if (melodyTimer) {
+          clearInterval(melodyTimer);
+          melodyTimer = null;
+        }
+      }
+    }
+
+    // Initialize active nav highlight
+    showView('opening');
+  </script>
+
+
+</body></html>
